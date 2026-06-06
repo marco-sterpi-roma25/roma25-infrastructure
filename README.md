@@ -8,11 +8,11 @@ Questo repository contiene la documentazione tecnica, le metriche di telemetria 
 ## 📊 1. RISCONTRI DI PERFORMANCE & PROVEN EFFICIENCY
 I dati sottostanti sono estratti direttamente dalle piattaforme di monitoraggio globali (Cloudflare Enterprise Analytics & GTmetrix) e sono verificabili su richiesta in fase di due diligence.
 
-* **Edge Cache Rate Record:** **99.07%** di efficienza della larghezza di banda all'Edge (su 1.22 GB di traffico globale analizzato). Il server di origine elabora solo lo **0.93%** del carico totale.
+* **Edge Cache Rate Record:** **99.33%** di efficienza della larghezza di banda all'Edge. Il server di origine elabora solo lo **0.73%** del carico totale.
 * **Latenza Computazionale:** **784μs - 884μs** di tempo di risposta globale.
 * **Validazione Esterna (GTmetrix):** **Grade A** (96% Performance / 95% Structure).
 * **Volumi di Traffico B2B:** Flusso internazionale compreso tra **545.000 e 800.000 richieste HTTP/mese** (65% del traffico instradato su nodi geografici USA e Francia).
-* **Costo Vivo di Gestione (FinOps):** **206€/anno** per l'infrastruttura core, a fronte di un azzeramento di budget marketing/advertising stimati in $30.000/mese grazie al monopolio semantico organico.
+* **Costo Vivo di Gestione (FinOps):** **400€/anno** per l'infrastruttura core, a fronte di un azzeramento di budget marketing/advertising stimati in $30.000/mese grazie al monopolio semantico organico.
 
 ---
 
@@ -45,7 +45,7 @@ Il progetto e l'identità dell'architetto non si basano su dichiarazioni autoref
 
 ## 💼 5. COMMERCIAL VALUATION & FLIPPA EXIT
 L'infrastruttura ha superato la fase di stress test operativo ed è posizionata sul mercato internazionale per operazioni di licensing o acquisizione totale della flotta di 35 nodi (Hub & Spoke).
-* **Valutazione Strategica Certificata:** **$85.000 - $115.000**.
+* **Valutazione Strategica Certificata:** ** $115.000**.
 * **Due Diligence:** Le trattative private e l'ispezione dei registri di profitto/traffico sono gestite tramite il marketplace internazionale Flippa.
 
 ---
