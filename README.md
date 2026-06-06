@@ -45,7 +45,7 @@ Il progetto e l'identità dell'architetto non si basano su dichiarazioni autoref
 
 ## 💼 5. COMMERCIAL VALUATION & FLIPPA EXIT
 L'infrastruttura ha superato la fase di stress test operativo ed è posizionata sul mercato internazionale per operazioni di licensing o acquisizione totale della flotta di 35 nodi (Hub & Spoke).
-* **Valutazione Strategica Certificata:** ** $115.000**.
+* **Valutazione Strategica Certificata:** ** $115.000 **.
 * **Due Diligence:** Le trattative private e l'ispezione dei registri di profitto/traffico sono gestite tramite il marketplace internazionale Flippa.
 
 ---
